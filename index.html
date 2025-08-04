@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Satria Fitra Nugraha</title>
+  <link rel="stylesheet" href="css/style.css" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="https://www.instagram.com/sattpart2_/?next=%2F" class="logo">SATRIA FITRA NUGRAHA</a>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <!-- <li><a href="#">Prestasi</a></li> -->
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="tombol">&#9776;</div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content" role="main" id="home">
+    <section class="content" aria-label="Introduction">
+      <h1>
+        Hi,<br />
+        I’m <b>Satria</b><br />
+        DEVELOPER
+      </h1>
+      <button class="contact-btn" type="button" aria-label="Contact Satria">Contact</button>
+    </section>
+    <div class="image-wrapper" aria-hidden="true">
+      <div class="blob-bg"></div>
+      <img
+        class="profile-img"
+        src="img/WhatsApp Image 2025-08-03 at 00.32.29_06cfcfac.jpg"
+        alt="Foto profil Satria"
+        onerror="this.onerror=null;this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/059d4759-5500-4362-8481-af0d21418808.png';"
+      />
+    </div>
+  </main>
+
+  <!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+  <div class="container about-content">
+    <!-- <div class="about-image">
+      <img src="img/WhatsApp Image 2025-08-03 at 00.32.29_06cfcfac.jpg" alt="Foto Satria">
+    </div> -->
+    <div class="about-text">
+      <h2>ABOUT ME</h2>
+      <h4><span class="highlight">SATRIA FITRA NUGRAHA</span> - DEVELOPER</h4>
+      <p>Saya adalah siswa SMK Wikrama Bogor yang mengambil jurusan PPLG karena memiliki minat besar di bidang teknologi, khususnya dalam pengembangan website. Sejak duduk di bangku SMP, saya sudah tertarik untuk membuat situs web sederhana, dan dari situlah muncul keinginan saya untuk menjadi seorang Web Developer profesional.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-behance"></i></a>
+        <a href="#"><i class="fab fa-dribbble"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/sattpart2_/"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="left-side">
+      <h1>CONTACT<br />ME</h1>
+      <hr />
+      <p class="contact-info">CONTACT INFO : +62 858 1378 4170</p>
+    </div>
+    <form action="https://formsubmit.co/youremail@gmail.com" method="POST">
+      <div class="form-header">SATRIA FITRA NUGRAHA</div>
+
+      <label for="email">EMAIL</label>
+      <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+
+      <label for="contactNo">CONTACT NO</label>
+      <input type="text" id="contactNo" name="contactNo" placeholder="+62..." pattern="[+0-9\s\-]+" />
+
+      <label for="message">MESSAGE</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." rows="4"></textarea>
+
+      <div class="form-actions">
+        <button type="reset">CANCEL</button>
+        <button type="submit">SEND</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+
+  <script>
+    const tombol = document.querySelector('.tombol');
+    const menu = document.querySelector('.menu');
+
+    tombol.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
